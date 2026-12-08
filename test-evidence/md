@@ -1,0 +1,42 @@
+## 📋 Levantamento de Cenários de Teste (`Levantamento de teste.xlsx`)
+
+Total de **36 cenários** organizados entre **Claro Sync** (elegibilidade VoLTE, gestão de ofertas e massas PJ migrado/não migrado) e **Transferência Rápida para Android** (DDD 91 a 99).
+
+| ID | Cenário de Teste | Bloco |
+| :--- | :--- | :--- |
+| CT01 | Validar inelegibilidade do assinante para contratação da oferta Claro Sync sem VoLTE | Claro Sync — Geral |
+| CT02 | Validar inelegibilidade do assinante para contratação da oferta Claro Sync por ausência de VoLTE | Claro Sync — Geral |
+| CT03 | Validar elegibilidade do assinante para contratação da oferta Claro Sync | Claro Sync — Geral |
+| CT04 | Validar consulta de ofertas associadas ao dispositivo sem ofertas contratadas | Claro Sync — Geral |
+| CT05 | Validar listagem de 4 ofertas Claro Sync disponíveis para contratação | Claro Sync — Geral |
+| CT06 | Validar contratação da oferta Claro Sync 1 para dispositivo | Claro Sync — Geral |
+| CT07 | Validar listagem de 3 ofertas Claro Sync disponíveis após contratação da oferta Claro Sync 1 | Claro Sync — Geral |
+| CT08 | Validar contratação da oferta Claro Sync 2 para dispositivo | Claro Sync — Geral |
+| CT09 | Validar listagem de 2 ofertas Claro Sync disponíveis após contratação da oferta Claro Sync 2 | Claro Sync — Geral |
+| CT10 | Validar contratação da oferta Claro Sync 3 para dispositivo | Claro Sync — Geral |
+| CT11 | Validar listagem de 1 oferta Claro Sync disponível após contratação da oferta Claro Sync 3 | Claro Sync — Geral |
+| CT12 | Validar contratação da oferta Claro Sync 4 para dispositivo | Claro Sync — Geral |
+| CT13 | Validar associação de 4 ofertas Claro Sync para dispositivo | Claro Sync — Geral |
+| CT20 | Validar ausência de ofertas Claro Sync associadas ao dispositivo após cancelamentos | Claro Sync — Geral |
+| CT21 | Validar elegibilidade do assinante da Massa PJ Migrado elegível para contratação da oferta Claro Sync | Massa PJ Migrado |
+| CT22 | Validar consulta de ofertas da Massa PJ Migrado elegível sem ofertas associadas | Massa PJ Migrado |
+| CT23 | Validar listagem de 4 ofertas Claro Sync disponíveis para a Massa PJ Migrado elegível | Massa PJ Migrado |
+| CT24 | Validar contratação da oferta Claro Sync 1 para a Massa PJ Migrado elegível | Massa PJ Migrado |
+| CT25 | Validar listagem de 3 ofertas Claro Sync disponíveis após contratação da oferta Claro Sync 1 na Massa PJ Migrado elegível | Massa PJ Migrado |
+| CT26 | Validar cancelamento da oferta Claro Sync 4 na Massa PJ Migrado elegível | Massa PJ Migrado |
+| CT27 | Validar ausência de ofertas Claro Sync associadas ao dispositivo da Massa PJ Migrado elegível | Massa PJ Migrado |
+| CT28 | Validar elegibilidade do assinante da Massa PJ Não Migrado elegível para contratação da oferta Claro Sync | Massa PJ Não Migrado |
+| CT29 | Validar consulta de ofertas da Massa PJ Não Migrado elegível sem ofertas associadas | Massa PJ Não Migrado |
+| CT30 | Validar listagem de 4 ofertas Claro Sync disponíveis para a Massa PJ Não Migrado elegível | Massa PJ Não Migrado |
+| CT31 | Validar contratação da oferta Claro Sync 1 para a Massa PJ Não Migrado elegível | Massa PJ Não Migrado |
+| CT32 | Validar listagem de 3 ofertas Claro Sync disponíveis após contratação da oferta Claro Sync 1 na Massa PJ Não Migrado elegível | Massa PJ Não Migrado |
+| CT33 | Validar cancelamento da oferta Claro Sync 4 na Massa PJ Não Migrado elegível | Massa PJ Não Migrado |
+| CT34 | Validar ausência de ofertas Claro Sync associadas ao dispositivo da Massa PJ Não Migrado elegível | Massa PJ Não Migrado |
+| CT35 | Validação de Transferência Android para DDD 91 | Transferência Android |
+| CT36 | Validar Transferência Rápida para Android DDD 92 | Transferência Android |
+| CT37 | Validar Transferência Rápida para Android DDD 93 | Transferência Android |
+| CT38 | Validar Transferência Rápida para Android DDD 95 | Transferência Android |
+| CT39 | Validar Transferência Rápida para Android DDD 96 | Transferência Android |
+| CT40 | Validar Transferência Rápida para Android DDD 97 | Transferência Android |
+| CT41 | Validar Transferência Rápida para Android para DDD 98 | Transferência Android |
+| CT42 | Validar Transferência Rápida para Android para DDD 99 | Transferência Android |
